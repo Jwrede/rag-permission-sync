@@ -1,0 +1,17 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find the performance rating scale in the provided excerpts. The only excerpt covers hotel limits in the travel policy.",
+  "pages": []
+ },
+ "cost_usd": 0.00012451,
+ "duration_ms": 1999,
+ "wall_ms": 3069,
+ "attempts": 1,
+ "key": "48cec62b050854b7"
+}

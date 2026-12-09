@@ -1,0 +1,19 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "The canteen lunch subsidy is EUR 3.50 per meal for employees and contractors on site (Bremen canteen).",
+  "pages": [
+   "canteen-and-parking"
+  ]
+ },
+ "cost_usd": 0.001585,
+ "duration_ms": 1527,
+ "wall_ms": 2472,
+ "attempts": 1,
+ "key": "6529288ad3bebeac"
+}

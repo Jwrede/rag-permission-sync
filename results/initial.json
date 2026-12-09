@@ -1,0 +1,18 @@
+{
+ "baseline": {
+  "leaks": [],
+  "misses": []
+ },
+ "full_sync": {
+  "api_calls": 77,
+  "seconds": 5.439
+ },
+ "pages": 21,
+ "users": [
+  "anna",
+  "ben",
+  "carla",
+  "dev",
+  "eve"
+ ]
+}

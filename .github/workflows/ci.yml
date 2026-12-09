@@ -1,0 +1,41 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[dev]'
+      - run: pytest -q
+
+  bookstack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[dev]'
+      - name: Start BookStack, MariaDB, PostgreSQL
+        run: timeout 600 scripts/bookstack-up.sh
+      - name: Seed
+        run: timeout 300 permsync seed
+      - name: Run the scenario against the live BookStack
+        run: timeout 900 permsync measure --out /tmp/run
+      - name: Compare with the committed results
+        run: python scripts/compare.py results /tmp/run
+      - name: Logs on failure
+        if: failure()
+        run: docker logs bsr-app | tail -50

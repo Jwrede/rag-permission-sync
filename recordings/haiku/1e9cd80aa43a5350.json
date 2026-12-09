@@ -1,0 +1,19 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "Performance is rated on a five-point scale from 1 (below expectations) to 5 (outstanding).",
+  "pages": [
+   "performance-review"
+  ]
+ },
+ "cost_usd": 8.102000000000001e-05,
+ "duration_ms": 1451,
+ "wall_ms": 2401,
+ "attempts": 1,
+ "key": "1e9cd80aa43a5350"
+}

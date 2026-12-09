@@ -1,0 +1,17 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find a lead time for framework customers in the excerpts. The only lead time mentioned is the standard 14 weeks from order confirmation for the KX-200 press, and it isn't stated to apply to framework customers.",
+  "pages": []
+ },
+ "cost_usd": 0.0017963,
+ "duration_ms": 1781,
+ "wall_ms": 2734,
+ "attempts": 1,
+ "key": "3245728cf327fa14"
+}

@@ -1,0 +1,19 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "Expenses must be submitted in the employee portal within 60 days after they were incurred; later submissions are not reimbursed.",
+  "pages": [
+   "expense-reimbursement"
+  ]
+ },
+ "cost_usd": 0.0015899000000000002,
+ "duration_ms": 1514,
+ "wall_ms": 2440,
+ "attempts": 1,
+ "key": "33cd1211b5184a49"
+}

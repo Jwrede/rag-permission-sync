@@ -1,0 +1,17 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find the deadline for submitting expenses in the provided excerpts. They only cover password/MFA rules and travel booking (at least five working days before departure).",
+  "pages": []
+ },
+ "cost_usd": 0.0015918,
+ "duration_ms": 1596,
+ "wall_ms": 2553,
+ "attempts": 1,
+ "key": "3892b5651dc85f53"
+}

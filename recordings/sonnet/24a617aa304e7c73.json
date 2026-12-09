@@ -1,0 +1,17 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find any information about Project Lindgren or its deadline in the provided excerpts. The only excerpt covers VPN access requests.",
+  "pages": []
+ },
+ "cost_usd": 0.0043469,
+ "duration_ms": 3340,
+ "wall_ms": 4226,
+ "attempts": 1,
+ "key": "24a617aa304e7c73"
+}

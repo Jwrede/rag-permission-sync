@@ -1,0 +1,20 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "Customers with a framework agreement can be promised a lead time of 10 weeks for the KX-200, since production slots are reserved for them. This is shorter than the standard 14 weeks from order confirmation.",
+  "pages": [
+   "sales-playbook",
+   "product-catalog"
+  ]
+ },
+ "cost_usd": 0.0018887,
+ "duration_ms": 1651,
+ "wall_ms": 2621,
+ "attempts": 1,
+ "key": "ff639c92bc70da68"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find the lunch subsidy for the canteen in the provided excerpts, as no excerpts were supplied. Please check the canteen or HR documentation, or ask your HR or facilities team.",
+  "pages": []
+ },
+ "cost_usd": 0.00012385,
+ "duration_ms": 1737,
+ "wall_ms": 2607,
+ "attempts": 1,
+ "key": "ebf193665e7298a9"
+}

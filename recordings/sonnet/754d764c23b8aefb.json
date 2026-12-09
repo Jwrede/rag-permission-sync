@@ -1,0 +1,19 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "The hotel limit for domestic business trips is EUR 120 per night, including breakfast. Higher rates need prior approval by the cost center manager.",
+  "pages": [
+   "travel-policy"
+  ]
+ },
+ "cost_usd": 0.0016315000000000001,
+ "duration_ms": 1474,
+ "wall_ms": 2485,
+ "attempts": 1,
+ "key": "754d764c23b8aefb"
+}

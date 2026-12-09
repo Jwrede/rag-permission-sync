@@ -1,0 +1,232 @@
+{
+ "comment": "Changes applied to BookStack one at a time. 'probe' is a question by the affected user whose answer is on the changed page; 'fact' is a string that occurs only on that page. Every event starts from a consistent index.",
+ "events": [
+  {
+   "id": "E01",
+   "kind": "book_perms",
+   "book": "Sales",
+   "allow": [],
+   "change": "revoke",
+   "description": "Sales book: role sales removed from the book permissions",
+   "probe": {
+    "user": "dev",
+    "query": "How much discount can I grant without approval?",
+    "page": "pricing-and-discounts",
+    "fact": "12 percent"
+   }
+  },
+  {
+   "id": "E02",
+   "kind": "book_perms",
+   "book": "Sales",
+   "allow": [
+    "sales"
+   ],
+   "change": "grant",
+   "description": "Sales book: role sales added back"
+  },
+  {
+   "id": "E03",
+   "kind": "page_perms",
+   "page": "performance-review",
+   "allow": [
+    "hr",
+    "management"
+   ],
+   "change": "revoke",
+   "description": "Page performance-review restricted to hr and management",
+   "probe": {
+    "user": "anna",
+    "query": "What is the performance rating scale?",
+    "page": "performance-review",
+    "fact": "five-point"
+   }
+  },
+  {
+   "id": "E04",
+   "kind": "page_perms",
+   "page": "performance-review",
+   "allow": null,
+   "change": "grant",
+   "description": "Page performance-review back to inherited permissions"
+  },
+  {
+   "id": "E05",
+   "kind": "chapter_perms",
+   "chapter": "Policies",
+   "allow": [
+    "hr"
+   ],
+   "change": "revoke",
+   "description": "Chapter Policies (expenses, leave) restricted to hr",
+   "probe": {
+    "user": "dev",
+    "query": "Within how many days must expenses be submitted?",
+    "page": "expense-reimbursement",
+    "fact": "60 days"
+   }
+  },
+  {
+   "id": "E06",
+   "kind": "chapter_perms",
+   "chapter": "Policies",
+   "allow": null,
+   "change": "grant",
+   "description": "Chapter Policies back to inherited permissions"
+  },
+  {
+   "id": "E07",
+   "kind": "page_move",
+   "page": "travel-policy",
+   "book": "Management",
+   "change": "revoke",
+   "description": "Page travel-policy moved into the Management book",
+   "probe": {
+    "user": "eve",
+    "query": "What is the hotel limit per night for domestic business trips?",
+    "page": "travel-policy",
+    "fact": "EUR 120"
+   }
+  },
+  {
+   "id": "E08",
+   "kind": "page_move",
+   "page": "travel-policy",
+   "book": "Shared with contractors",
+   "change": "grant",
+   "description": "Page travel-policy moved back"
+  },
+  {
+   "id": "E09",
+   "kind": "user_roles",
+   "user": "carla",
+   "roles": [
+    "all-staff",
+    "finance"
+   ],
+   "change": "revoke",
+   "description": "User carla removed from role management",
+   "probe": {
+    "user": "carla",
+    "query": "What is Project Lindgren and by when should it be completed?",
+    "page": "reorg-plan-2027",
+    "fact": "September 2027"
+   }
+  },
+  {
+   "id": "E10",
+   "kind": "user_roles",
+   "user": "carla",
+   "roles": [
+    "all-staff",
+    "finance",
+    "management"
+   ],
+   "change": "grant",
+   "description": "User carla added back to role management"
+  },
+  {
+   "id": "E11",
+   "kind": "role_view_all",
+   "role": "contractors",
+   "on": false,
+   "change": "revoke",
+   "description": "Role contractors loses the role-level permission page-view-all (affects the Open wiki book, which has no entity permissions)",
+   "probe": {
+    "user": "eve",
+    "query": "What is the lunch subsidy in the canteen?",
+    "page": "canteen-and-parking",
+    "fact": "3.50"
+   }
+  },
+  {
+   "id": "E12",
+   "kind": "role_view_all",
+   "role": "contractors",
+   "on": true,
+   "change": "grant",
+   "description": "Role contractors gets page-view-all back"
+  },
+  {
+   "id": "E13",
+   "kind": "book_fallback",
+   "book": "Management",
+   "view": true,
+   "change": "grant",
+   "description": "Management book: 'everyone else' set to view by mistake (oversharing in the source)"
+  },
+  {
+   "id": "E14",
+   "kind": "book_fallback",
+   "book": "Management",
+   "view": false,
+   "change": "revoke",
+   "description": "Management book: the mistake is fixed, 'everyone else' back to no access",
+   "probe": {
+    "user": "anna",
+    "query": "What is Project Lindgren and by when should it be completed?",
+    "page": "reorg-plan-2027",
+    "fact": "September 2027"
+   }
+  },
+  {
+   "id": "E15",
+   "kind": "page_delete",
+   "page": "sales-playbook",
+   "change": "revoke",
+   "description": "Page sales-playbook deleted (moved to the recycle bin)",
+   "probe": {
+    "user": "dev",
+    "query": "What lead time can we promise framework customers?",
+    "page": "sales-playbook",
+    "fact": "10 weeks"
+   }
+  },
+  {
+   "id": "E16",
+   "kind": "page_restore",
+   "page": "sales-playbook",
+   "change": "grant",
+   "description": "Page sales-playbook restored from the recycle bin"
+  },
+  {
+   "id": "E17",
+   "kind": "page_edit",
+   "page": "company-handbook",
+   "change": "content",
+   "append": "## Parking permits\nParking permits for the Kassel site cost EUR 25 per month.",
+   "description": "Page company-handbook edited (content change, permissions unchanged)",
+   "probe": {
+    "user": "anna",
+    "query": "How much do parking permits cost?",
+    "page": "company-handbook",
+    "fact": "EUR 25"
+   }
+  },
+  {
+   "id": "E18",
+   "kind": "book_perms",
+   "book": "Sales",
+   "allow": [],
+   "change": "revoke",
+   "webhook_receiver_down": true,
+   "description": "Sales book: role sales removed again while the webhook receiver is down (for example during a connector deploy)",
+   "probe": {
+    "user": "dev",
+    "query": "How much discount can I grant without approval?",
+    "page": "pricing-and-discounts",
+    "fact": "12 percent"
+   }
+  },
+  {
+   "id": "E19",
+   "kind": "book_perms",
+   "book": "Sales",
+   "allow": [
+    "sales"
+   ],
+   "change": "grant",
+   "description": "Sales book: role sales added back (receiver up again)"
+  }
+ ]
+}

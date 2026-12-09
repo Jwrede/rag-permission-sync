@@ -1,0 +1,19 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find the hotel limit per night for domestic business trips in the provided excerpts. The excerpt only covers the Bremen canteen hours and the EUR 3.50 lunch subsidy.",
+  "pages": [
+   "canteen-and-parking"
+  ]
+ },
+ "cost_usd": 9.753e-05,
+ "duration_ms": 1398,
+ "wall_ms": 2240,
+ "attempts": 1,
+ "key": "5b27dffa885a37bb"
+}

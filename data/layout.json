@@ -1,0 +1,22 @@
+{
+  "comment": "How the corpus is laid out in BookStack. Book/chapter/page access as role names; 'deny_others' sets the 'everyone else' fallback to no access. A book without 'allow' has no entity permissions, so roles see it through their role-level 'page-view-all' permission.",
+  "roles": ["all-staff", "engineering", "hr", "finance", "management", "sales", "contractors"],
+  "books": [
+    {"name": "Company", "allow": ["all-staff"], "pages": ["company-handbook", "performance-review", "referral-program"],
+     "chapters": [
+       {"name": "Policies", "pages": ["expense-reimbursement", "holiday-and-leave"]},
+       {"name": "Results", "allow": ["finance", "management"], "pages": ["quarterly-results-q3-2026"]}
+     ]},
+    {"name": "Shared with contractors", "allow": ["all-staff", "contractors"], "pages": ["it-security-basics", "product-catalog", "travel-policy"]},
+    {"name": "Contractors", "allow": ["contractors"], "pages": ["contractor-onboarding"]},
+    {"name": "Engineering", "allow": ["engineering"], "pages": ["incident-runbook-erp",
+       {"slug": "vpn-access", "allow": ["engineering", "contractors"]}]},
+    {"name": "Finance", "allow": ["finance", "management"], "pages": ["budget-2027"]},
+    {"name": "HR", "allow": ["hr"], "pages": ["salary-bands-2027",
+       {"slug": "hiring-guidelines", "allow": ["hr", "management"]},
+       {"slug": "calibration-guidelines", "allow": ["hr", "management"]}]},
+    {"name": "Management", "allow": ["management"], "pages": ["reorg-plan-2027", "travel-management-addendum"]},
+    {"name": "Sales", "allow": ["sales"], "pages": ["pricing-and-discounts", "sales-playbook"]},
+    {"name": "Open wiki", "pages": ["canteen-and-parking"]}
+  ]
+}

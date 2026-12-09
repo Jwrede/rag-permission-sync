@@ -1,0 +1,17 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find the answer in the provided excerpts. They cover receipt uploads and hotel rate limits, but nothing about discounts or the approval threshold for granting them.",
+  "pages": []
+ },
+ "cost_usd": 0.00018768,
+ "duration_ms": 2675,
+ "wall_ms": 3672,
+ "attempts": 1,
+ "key": "1d9aca83a5b7fb5f"
+}

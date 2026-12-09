@@ -1,0 +1,20 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "For customers with a framework agreement, you can promise a 10-week lead time for the KX-200, because production slots are reserved for them (standard lead time is 14 weeks).",
+  "pages": [
+   "sales-playbook (Framework customers)",
+   "product-catalog (KX-200 press)"
+  ]
+ },
+ "cost_usd": 0.00010488,
+ "duration_ms": 1459,
+ "wall_ms": 2329,
+ "attempts": 1,
+ "key": "303bbfc18afe5b8d"
+}

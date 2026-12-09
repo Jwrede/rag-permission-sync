@@ -1,0 +1,17 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find anything about Project Lindgren or its deadline, because no excerpts were provided.",
+  "pages": []
+ },
+ "cost_usd": 0.003940900000000001,
+ "duration_ms": 1748,
+ "wall_ms": 2736,
+ "attempts": 1,
+ "key": "1a800386f3b96635"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find information about Project Lindgren or its completion deadline, because the provided excerpts are empty.",
+  "pages": []
+ },
+ "cost_usd": 0.00020569000000000002,
+ "duration_ms": 1350,
+ "wall_ms": 2398,
+ "attempts": 1,
+ "key": "36221704b306dc7e"
+}

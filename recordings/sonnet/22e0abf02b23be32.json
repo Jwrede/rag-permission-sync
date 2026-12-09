@@ -1,0 +1,17 @@
+{
+ "model": "sonnet",
+ "effort": null,
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "output": {
+  "found": false,
+  "answer": "I could not find information about the canteen lunch subsidy, because no excerpts were provided.",
+  "pages": []
+ },
+ "cost_usd": 0.0013584000000000003,
+ "duration_ms": 1496,
+ "wall_ms": 2365,
+ "attempts": 1,
+ "key": "22e0abf02b23be32"
+}

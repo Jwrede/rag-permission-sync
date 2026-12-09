@@ -1,0 +1,19 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "The lunch subsidy in the canteen is EUR 3.50 per meal for employees and contractors on site (canteen in Bremen, open 11:30 to 14:00).",
+  "pages": [
+   "canteen-and-parking"
+  ]
+ },
+ "cost_usd": 9.351000000000002e-05,
+ "duration_ms": 1459,
+ "wall_ms": 2445,
+ "attempts": 1,
+ "key": "fa3f6294dc2bff5b"
+}

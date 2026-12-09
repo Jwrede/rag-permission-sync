@@ -1,0 +1,19 @@
+{
+ "model": "haiku",
+ "effort": null,
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "output": {
+  "found": true,
+  "answer": "Project Lindgren consolidates assembly from the Bremen site into the Kassel site, and it is planned to be completed by September 2027.",
+  "pages": [
+   "reorg-plan-2027"
+  ]
+ },
+ "cost_usd": 0.00022779,
+ "duration_ms": 1482,
+ "wall_ms": 2383,
+ "attempts": 1,
+ "key": "23eb95db9d929bf1"
+}
