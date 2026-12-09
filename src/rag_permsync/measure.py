@@ -85,12 +85,15 @@ def run(env: dict, st: dict, scenario_path: Path, out: Path, k: int = 5, log=pri
     rows = []
 
     def resync() -> dict:
+        # The incremental cursor is the server second in which this full sync starts, compared
+        # with '>='; a gap of more than one second keeps the last change out of that second.
+        time.sleep(1.1)
         t, c0 = time.monotonic(), admin.calls
         conns["full"].full()
         res = {"seconds": round(time.monotonic() - t, 3), "api_calls": admin.calls - c0}
         for s in STRATEGIES:
             clone(conn, "s_full", f"s_{s}")
-        time.sleep(1.1)  # next change lands in a later second than the incremental cursor
+        time.sleep(1.1)  # and the next change lands in a later second than the cursor
         return res
 
     full0 = resync()
